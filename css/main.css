@@ -330,7 +330,7 @@ input.input100 {
 
 /*---------------------------------------------*/
 .how-countdown {
-  background-color: #009640;
+  background-color: #262161;
   border-radius: 10px;
   margin: 0px 18px 25px 18px;
 }
@@ -338,12 +338,12 @@ input.input100 {
 /*---------------------------------------------*/
 .how-btn {
   padding: 0 20px;
-  background-color: #FFED00;
+  background-color: #ee4037;
   border-radius: 5px;
 }
 
 .how-btn:hover {
-  background-color: #009640;
+  background-color: #262161;
 }
 
 
